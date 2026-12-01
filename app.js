@@ -9,7 +9,8 @@ const guides = {
     title: "Hướng dẫn tích hợp Giấy khai sinh",
     steps: [
       "Mở ứng dụng VNeID trên điện thoại và đăng nhập tài khoản định danh điện tử mức độ 2.",
-      "Tại màn hình chính, chọn Nhóm dịch vụ → Dịch vụ khác.",
+      "Tại màn hình Trang chủ, nếu xuất hiện thông báo chờ xác nhận tích hợp, chọn Truy cập chức năng và tích hợp Giấy khai sinh nếu có.",
+      "Cập nhật thủ công: Tại màn hình chính, chọn Nhóm dịch vụ → Dịch vụ khác.",
       "Chọn Cung cấp thông tin cho CQNN (Cơ quan nhà nước).",
       "Xác thực bằng mật khẩu Passcode 6 chữ số hoặc phương thức xác thực được ứng dụng yêu cầu.",
       "Chọn Tạo mới (nếu có), sau đó chọn loại thông tin Giấy khai sinh.",
