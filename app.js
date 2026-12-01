@@ -20,8 +20,6 @@ const guides = {
       "Theo dõi kết quả xử lý trên ứng dụng VNeID. Khi được phê duyệt, kiểm tra lại thông tin giấy tờ."
     ],
     note: "Ảnh giấy khai sinh cần rõ nét, không bị mất góc hoặc lóa sáng. Hướng dẫn này áp dụng cho giấy khai sinh của người đứng tên tài khoản; trường hợp trẻ em cần thực hiện theo hướng dẫn dành cho người đại diện hợp pháp.",
-    source: "https://sabinh.quangngai.gov.vn/tin-tuc/-huong-dan-tich-hop-giay-khai-sinh-tren-ung-dung-vneid.html",
-    sourceName: "UBND xã Sa Bình – Quảng Ngãi"
   },
 
   bank: {
