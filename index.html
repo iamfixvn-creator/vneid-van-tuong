@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#082b55">
+<meta name="description" content="Cổng hướng dẫn tích hợp giấy tờ trên ứng dụng VNeID - Chuyển đổi số xã Vạn Tường.">
+<title>Hướng dẫn tích hợp giấy tờ trên VNeID | Xã Vạn Tường</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap nav">
+ <a class="brand" href="#"><span class="brand-mark">VT</span><span><b>CHUYỂN ĐỔI SỐ</b><small>XÃ VẠN TƯỜNG</small></span></a>
+ <nav><a href="#danh-muc">Danh mục giấy tờ</a><a href="#huong-dan">Cách thực hiện</a><a href="#van-ban">Văn bản</a></nav>
+ <a class="nav-cta" href="https://vneid.gov.vn/" target="_blank" rel="noopener">VNeID <span>↗</span></a>
+ <button class="menu" id="menuBtn" aria-label="Mở menu">☰</button>
+</div></header>
+<main>
+<section class="hero"><div class="hero-grid"></div><div class="wrap hero-inner">
+ <div class="eyebrow"><span></span> CỔNG THÔNG TIN HƯỚNG DẪN NGƯỜI DÂN</div>
+ <h1>HƯỚNG DẪN TÍCH HỢP<br><em>GIẤY TỜ TRÊN VNeID</em></h1>
+ <p class="hero-sub">Chủ động cập nhật thông tin – Hoàn thiện hồ sơ số – Thuận tiện thực hiện thủ tục hành chính.</p>
+ <div class="hero-meta"><span>NGHỊ QUYẾT 66.22/2026/NQ-CP</span><i></i><span>CÔNG AN XÃ VẠN TƯỜNG BIÊN SOẠN</span></div>
+ <a class="hero-btn" href="#danh-muc">Xem danh mục hướng dẫn <b>↓</b></a>
+ <div class="hero-seal"><div class="seal-inner"><span>VNeID</span><b>VẠN TƯỜNG</b><small>CÔNG DÂN SỐ</small></div></div>
+</div></section>
+<section class="intro wrap">
+ <div><div class="section-kicker">ĐỒNG HÀNH CÙNG NGƯỜI DÂN</div><h2>Mỗi giấy tờ – Một tiện ích số</h2><p>Tra cứu từng nhóm giấy tờ, xem mã QR để mở tài liệu hướng dẫn chi tiết hoặc truy cập đường dẫn liên quan. Các thao tác thực hiện trực tiếp trên ứng dụng VNeID.</p></div>
+ <div class="stats"><div><strong>05</strong><span>Thông tin, giấy tờ<br>cơ bản</span></div><div><strong>12</strong><span>Danh mục theo<br>Phụ lục I</span></div><div><strong>11</strong><span>Mã QR được<br>đơn vị cung cấp</span></div></div>
+</section>
+<section class="catalog" id="danh-muc"><div class="wrap">
+ <div class="section-head"><div><div class="section-kicker">TRA CỨU NHANH</div><h2>Danh mục giấy tờ cần tích hợp</h2><p>Chọn từng loại giấy tờ để xem hướng dẫn và quét mã QR.</p></div>
+ <div class="searchbox"><span>⌕</span><input id="search" type="search" placeholder="Tìm tên giấy tờ..." aria-label="Tìm giấy tờ"></div></div>
+ <div class="tabs"><button class="tab active" data-filter="all">Tất cả <b>12</b></button><button class="tab" data-filter="basic">05 giấy tờ cơ bản <b>05</b></button><button class="tab" data-filter="other">07 giấy tờ thiết yếu khác <b>07</b></button></div>
+ <div class="group-title"><span class="group-number">01</span><div><h3>05 THÔNG TIN, GIẤY TỜ CƠ BẢN</h3><p>Được xác định là “Cơ bản” tại Phụ lục I Nghị quyết 66.22/2026/NQ-CP.</p></div><span class="group-line"></span></div>
+ <div class="cards" id="basicCards"></div>
+ <div class="group-title other-title"><span class="group-number">02</span><div><h3>07 GIẤY TỜ THIẾT YẾU KHÁC</h3><p>Tích hợp tương ứng với thành phần hồ sơ của thủ tục hành chính theo Nghị quyết.</p></div><span class="group-line"></span></div>
+ <div class="cards" id="otherCards"></div>
+ <div class="empty" id="empty" hidden>Không tìm thấy giấy tờ phù hợp.</div>
+ <div class="extra-note"><b>Lưu ý:</b> Bộ tài liệu QR do đơn vị cung cấp có thêm mục <b>Hộ chiếu</b>. Đây là tài liệu bổ sung, không tính vào 12 mục của Phụ lục I nêu trên.</div>
+</div></section>
+<section class="how wrap" id="huong-dan"><div class="how-copy"><div class="section-kicker">HƯỚNG DẪN CHUNG</div><h2>Trước khi tích hợp,<br>người dân cần chuẩn bị</h2><p>Để quá trình thực hiện thuận lợi, người dân nên kiểm tra các điều kiện cơ bản sau:</p>
+ <ol><li><b>Cài đặt/cập nhật VNeID</b><span>Sử dụng ứng dụng VNeID chính thức và cập nhật phiên bản mới nhất.</span></li><li><b>Đăng nhập tài khoản định danh điện tử</b><span>Chuẩn bị tài khoản định danh điện tử mức độ 2 khi chức năng yêu cầu.</span></li><li><b>Kiểm tra thông tin cá nhân</b><span>Đối chiếu họ tên, ngày sinh, số định danh và dữ liệu giấy tờ.</span></li><li><b>Thực hiện theo chức năng hiển thị</b><span>Tên mục, vị trí chức năng có thể thay đổi theo phiên bản ứng dụng và loại giấy tờ.</span></li></ol>
+ </div><div class="phone-card"><div class="phone-top"><span></span><span></span><span></span></div><div class="phone-screen"><div class="app-icon">V</div><b>VNeID</b><small>ỨNG DỤNG ĐỊNH DANH ĐIỆN TỬ</small><div class="phone-rule"></div><div class="phone-row"><i>▣</i><span>Ví giấy tờ</span><b>›</b></div><div class="phone-row"><i>◎</i><span>Thông tin cá nhân</span><b>›</b></div><div class="phone-row"><i>▤</i><span>Thủ tục hành chính</span><b>›</b></div><div class="phone-tip">Giao diện minh họa. Thực hiện theo chức năng thực tế trên ứng dụng.</div></div></div>
+</section>
+<section class="legal" id="van-ban"><div class="wrap legal-inner"><div><div class="section-kicker">CĂN CỨ PHÁP LÝ</div><h2>Nghị quyết 66.22/2026/NQ-CP</h2><p>Nghị quyết của Chính phủ về phát triển công dân số, ban hành ngày 09/07/2026, có hiệu lực từ ngày 15/08/2026.</p><p class="legal-small">Việc hoàn thành 05 loại thông tin, giấy tờ cơ bản và thực hiện thủ tục hành chính đáp ứng điều kiện tại Phụ lục II, Phụ lục III là căn cứ để được xem xét miễn, giảm phí, lệ phí tương ứng theo quy định; không đồng nghĩa mọi thủ tục đều tự động được miễn, giảm.</p></div><a class="legal-link" href="https://vanban.chinhphu.vn/?classid=1&docid=218858&pageid=27160" target="_blank" rel="noopener"><span>VĂN BẢN CHÍNH THỨC</span><b>Tra cứu Nghị quyết <i>↗</i></b></a></div></section>
+<section class="notice wrap"><div class="notice-icon">i</div><div><b>Thông tin cần lưu ý</b><p>Website này là tài liệu tuyên truyền, hướng dẫn tham khảo. Việc tích hợp phụ thuộc dữ liệu của cơ quan quản lý và chức năng đang được cung cấp trên VNeID. Không cung cấp mật khẩu, mã OTP hoặc thông tin đăng nhập cho bất kỳ cá nhân nào. Khi gặp lỗi dữ liệu, người dân liên hệ cơ quan có thẩm quyền để được hướng dẫn.</p></div></section>
+</main>
+<footer><div class="wrap footer-inner"><div class="brand footer-brand"><span class="brand-mark">VT</span><span><b>CHUYỂN ĐỔI SỐ</b><small>XÃ VẠN TƯỜNG</small></span></div><div class="footer-credit"><b>ĐƠN VỊ BIÊN SOẠN: CÔNG AN XÃ VẠN TƯỜNG</b><small>Thông tin phục vụ công tác tuyên truyền, hướng dẫn người dân thực hiện chuyển đổi số.</small></div><span class="copyright">© 2026</span></div></footer>
+<div class="modal" id="qrModal" aria-hidden="true"><div class="modal-backdrop" data-close></div><div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" data-close aria-label="Đóng">×</button><div class="section-kicker">MÃ QR HƯỚNG DẪN</div><h3 id="modalTitle">Tên giấy tờ</h3><p id="modalDesc"></p><img id="modalQr" alt="Mã QR tài liệu hướng dẫn"><div class="modal-actions"><a id="openDrive" class="primary-action" href="#" target="_blank" rel="noopener">Mở tài liệu hướng dẫn ↗</a><button id="saveQr" class="secondary-action">Tải mã QR</button></div><small class="modal-help">Dùng camera điện thoại quét mã QR để truy cập thư mục tài liệu.</small></div></div>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
